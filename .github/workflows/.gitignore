@@ -1,6 +1,6 @@
 # Database credentials
 includes/db-config.php
-
+PHPMailer/
 
  
 # Environment variables
